@@ -501,15 +501,15 @@
     },
     {
       "date": "2026-12-17",
-      "requests": 1,
-      "successes": 1,
+      "requests": 2,
+      "successes": 2,
       "failures": 0,
-      "response_body_bytes": 2638
+      "response_body_bytes": 5276
     }
   ],
   "measurement": "Response body bytes read by the scheduled exporter; excludes HTTP overhead, other clients and other Supabase services. Not a billing total.",
-  "last_attempt_at": "2026-12-17T00:29:41.298Z",
-  "last_success_at": "2026-12-17T00:29:41.298Z",
+  "last_attempt_at": "2026-12-17T06:28:21.008Z",
+  "last_success_at": "2026-12-17T06:28:21.008Z",
   "last_snapshot_at": "2026-12-15T22:00:00.216Z",
   "last_response_body_bytes": 2638,
   "last_snapshot_bytes": 1823,
